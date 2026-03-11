@@ -1,0 +1,2 @@
+$nombre = ReadHost "¿Cual es tu nombre?"
+Write-Host "¡Hola, $nombre! Bienvenido a PowerShell"
