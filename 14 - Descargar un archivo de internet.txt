@@ -1,0 +1,1 @@
+Invoke-WebRequest -Uri "https://www.winzip.com/es/download/winzip/" -Outfile ".\archivo.zip"
